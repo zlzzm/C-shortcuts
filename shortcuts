@@ -1,0 +1,4 @@
+#define in(x) cin >> x
+#define out(x) cout << x
+#define outln(x) cout << x << "\n"
+#define fastio ios::sync_with_stdio(false); cin.tie(NULL);
